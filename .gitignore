@@ -13,3 +13,4 @@ kanjidic2.xml.gz
 rikaitan-import-linux.zip
 
 node_modules
+__pycache__/
